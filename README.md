@@ -312,7 +312,7 @@ CrediTrack-Credit-Card-Default-Risk-Analysis/
 ### Connect with me
 
 - 💻 **GitHub:** [kar4mveer](https://github.com/kar4mveer)
-- 🔗 **LinkedIn:** [Karamveer Singh](https://www.linkedin.com/in/kar4mveer/)
+- 🔗 **LinkedIn:** [kar4mveer](https://www.linkedin.com/in/kar4mveer/)
 
 ---
 
